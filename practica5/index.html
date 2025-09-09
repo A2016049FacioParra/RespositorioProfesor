@@ -1,43 +1,95 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <title>Ejemplos de Selectores CSS</title>
-  <link rel="stylesheet" href="estilos.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videojuegos</title>
+    <link rel="stylesheet" href="estilosnuevospractica5.css">
 </head>
 <body>
-  <h1>Ejemplos de Selectores CSS</h1>
+    <header>
+        <h2>Mis videojuegos favoritos</h2>
+        <nav>
+            <a href="videojuegos.html" target="_blank">Videojuegos</a> <!-- Selector atributo -->
+            <a href="mangas.html">Mangas</a>
+            <a href="personalidad.html">Personalidad</a>
+            <a href="comidas.html">Comidas</a>
+            <a href="formulario.html">formulario</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Algunos de mis juegos favoritos</h2>
+        <ul>
+            <li class="importante">Roblox</li> <!-- Selector clase -->
+            <li id="especial">Genshin Impact</li> <!-- Selector ID -->
+            <li>Left 4 Dead 1 y 2</li>
+            <li>Guardian Tales</li>
+        </ul>
 
-  <!-- Selector Universal -->
-  <section id="universal">
-    <h2>Selector Universal (*)</h2>
-    <p>Aplica estilos a <strong>todos los elementos</strong>.</p>
+        <header>
+            <h2>Roblox</h2>
+        </header>
+        <main>
+            <blockquote cite="https://es.wikipedia.org/wiki/Roblox">
+                Roblox es una plataforma de videojuegos en línea y un sistema de creación de videojuegos desarrollado por Roblox Corporation.
+           </blockquote>
+           <p>Fue uno de los juegos que mas he jugado en lo que llevo de vida.</p>
+           <figure>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Roblox_Logo_2022.svg/350px-Roblox_Logo_2022.svg.png" alt="Logo del juego">
+           </figure>
+           <footer>
+            <hr>
+           </footer>
+        </main>
 
-    <h3>Código CSS</h3>
-    <pre><code>* { margin: 5px; padding: 5px; border: 1px solid gray; }</code></pre>
+        <header>
+            <h2>Genshin Impact</h2>
+        </header>
+        <main>
+            <blockquote cite="https://genshin-impact.fandom.com/wiki/Genshin_Impact_Wiki">
+                Genshin Impact es un RPG de acción de mundo abierto desarrollado y publicado por HoYoverse.
+            </blockquote>
+            <p>En comparacion con otros juegos este solo llevo jugandolo un año.</p>
+            <figure>
+                <img src="https://m.media-amazon.com/images/M/MV5BYmQ1Y2IzYTUtNTU5NC00MmVmLTkzZTctMzIyMzE0MGZjMjZmXkEyXkFqcGdeQXVyNzEzNjU1NDg@._V1_.jpg" alt="Logo del juego">
+            </figure>
+            <footer>
+                <hr>
+            </footer>
+        </main>
 
-    <h3>Resultado</h3>
-    <div class="ejemplo">
-      <p>Este párrafo tiene borde y margen porque se aplicó el selector universal.</p>
-    </div>
-  </section>
+        <header>
+            <h2>Left 4 Dead 1 y 2</h2>
+        </header>
+        <main>
+            <blockquote cite="https://justshapesandbeats-fandom-com.translate.goog/wiki/Story?_x_tr_sl=en&_x_tr_tl=es">
+                Left 4 Dead, desarrollado por Valve Corporation, es un shooter cooperativo de terror y supervivencia.
+            </blockquote>
+            <p>Este juego me ha acompañado desde la secundaria.</p>
+            <figure>
+                <img src="https://th.bing.com/th/id/OIP.f7tCIHy2d3T9qvWR4uslogHaEK?rs=1&pid=ImgDetMain" alt="Left 4 Dead">
+            </figure>
+            <footer>
+                <hr>
+            </footer>
+        </main>
 
-  <!-- Selector de Tipo -->
-  <section id="tipo">
-    <h2>Selector de Tipo (p, h1...)</h2>
-    <p>Aplica estilos a todos los elementos de un mismo tipo.</p>
+        <header>
+            <h2>Guardian Tales</h2>
+        </header>
 
-    <h3>Código CSS</h3>
-    <pre><code>p { color: blue; font-style: italic; }</code></pre>
-
-    <h3>Resultado</h3>
-    <div class="ejemplo">
-      <p>Este es un párrafo estilizado con selector de tipo.</p>
-      <p>Todos los párrafos están en azul e itálica.</p>
-    </div>
-  </section>
-
-  <!-- Aquí seguirías con: ID, Clase, Atributo, Lista, Descendientes, Hijos directos, Hermano adyacente, Hermano general -->
-
+        <main>
+            <blockquote cite="https://guardian-tales.fandom.com/wiki/Guardian_Tales">
+                Guardian Tales es un juego de rol de aventuras móviles basado en acción con acertijos y combate de acción reactiva.
+            </blockquote>
+            <p>Este juego me ha gustado por su historia variada.</p>
+            <figure>
+                <img src="https://img.opencritic.com/game/13816/AVPFgFdr.jpg" alt="Guardian Tales">
+            </figure>
+            <footer>
+                <hr>
+            </footer>
+        </main>
+    </main>
 </body>
 </html>
