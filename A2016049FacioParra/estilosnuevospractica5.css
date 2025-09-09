@@ -1,0 +1,53 @@
+/* 1. Universal */
+* {
+    font-family: Arial, sans-serif;
+}
+
+/* 2. Tipo */
+p {
+    color: darkblue;
+}
+
+/* 3. ID */
+#especial {
+    background-color: yellow;
+}
+
+/* 4. Clase */
+.importante {
+    color: red;
+    font-weight: bold;
+}
+
+/* 5. Atributo */
+a[target="_blank"] {
+    color: green;
+    text-decoration: underline;
+}
+
+/* 6. Lista */
+h2, li {
+    color: purple;
+}
+
+/* 7. Descendiente */
+main p {
+    border-left: 3px solid lightblue;
+    padding-left: 5px;
+}
+
+/* 8. Hijo directo */
+ul > li {
+    list-style-type: square;
+}
+
+/* 9. Hermano adyacente */
+h2 + p {
+    background-color: lightpink;
+}
+
+/* 10. Hermano general */
+h2 ~ figure {
+    border: 2px dashed orange;
+    padding: 5px;
+}
